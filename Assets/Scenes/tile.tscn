@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cnprh566hs4eb"]
+
+[ext_resource type="Script" uid="uid://cce55oui2j48d" path="res://Assets/Scenes/tile.gd" id="1_okgto"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_ieyy2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_okgto"]
+size = Vector2(67.48, 72.135)
+
+[node name="Tile" type="Node2D" unique_id=1711470508]
+script = ExtResource("1_okgto")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=434289667]
+scale = Vector2(67.50001, 72.155174)
+texture = SubResource("PlaceholderTexture2D_ieyy2")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=410829672]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1328789998]
+shape = SubResource("RectangleShape2D_okgto")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]

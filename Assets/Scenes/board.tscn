@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bc50swuexu78o"]
+
+[ext_resource type="PackedScene" uid="uid://cnprh566hs4eb" path="res://Assets/Scenes/tile.tscn" id="1_ivovw"]
+
+[node name="Board" type="Node2D" unique_id=1722216365]
+
+[node name="Tile" parent="." unique_id=1711470508 instance=ExtResource("1_ivovw")]
+position = Vector2(553, 308)
