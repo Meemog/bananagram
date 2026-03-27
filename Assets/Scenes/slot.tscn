@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://2fhsm7rmmed2"]
+
+[ext_resource type="Shape2D" uid="uid://dwupggwk5fjv6" path="res://Assets/Objects/slot_shape.tres" id="1_bdtki"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_bdtki"]
+
+[node name="Slot" type="Node2D" unique_id=373122438]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=741970367]
+visible = false
+modulate = Color(0.21990249, 0.64470625, 1, 1)
+position = Vector2(-4.172325e-07, 0)
+scale = Vector2(68, 72)
+texture = SubResource("PlaceholderTexture2D_bdtki")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=834591464]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=363108086]
+shape = ExtResource("1_bdtki")

@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dygllrqdwe7b6"]
+
+[ext_resource type="PackedScene" uid="uid://bc50swuexu78o" path="res://Assets/Scenes/board.tscn" id="1_elf4b"]
+[ext_resource type="Script" uid="uid://356u0obw0lhv" path="res://Assets/Scenes/main.gd" id="1_guoxd"]
+[ext_resource type="PackedScene" uid="uid://cnprh566hs4eb" path="res://Assets/Scenes/tile.tscn" id="1_l26l0"]
+
+[node name="Main" type="Node2D" unique_id=1722216365]
+script = ExtResource("1_guoxd")
+x_tile_apothem = 7
+y_tile_apothem = 4
+
+[node name="Origin" type="Node2D" parent="." unique_id=823305131]
+position = Vector2(512, 316)
+
+[node name="Board" parent="." unique_id=541079656 instance=ExtResource("1_elf4b")]
+position = Vector2(577, 381)
+
+[node name="Slots" type="Node" parent="." unique_id=941582764]
+
+[node name="Tile" parent="." unique_id=1711470508 instance=ExtResource("1_l26l0")]
+position = Vector2(672, 316)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=472991608]
+position = Vector2(513, 317)
+zoom = Vector2(0.515, 0.515)
